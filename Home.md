@@ -27,7 +27,7 @@ También puede resultar difícil recordar los precios y las compras realizadas a
 
 Por este motivo, Mi Stock busca centralizar esta información en una aplicación móvil, permitiendo consultar rápidamente el estado del inventario y saber qué productos necesitan reposición.
 
-4. ¿Qué es un Wireframe?
+## 4. ¿Qué es un Wireframe?
 
 Un wireframe es una representación visual sencilla de la estructura de una página o pantalla de una aplicación.
 
