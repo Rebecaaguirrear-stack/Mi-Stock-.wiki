@@ -1,4 +1,3 @@
-#  Mi-Stock- wiki!
 ## 1.Introducción
 
 Antes de comenzar a desarrollar una aplicación móvil es importante planificar cómo estará organizada y cómo interactuará el usuario con ella. Una de las herramientas que permite realizar esta planificación es el wireframe.
